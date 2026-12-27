@@ -9,4 +9,6 @@ Fetching daily weather forecasts for London, Leeds and Bristol from the Open-Met
 
 ## Run it
 Install `requests`, then run `fetch_weather.ipynb`.
+
+##Next
 Load all cities into a database and add data quality checks.
