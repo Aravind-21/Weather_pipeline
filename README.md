@@ -8,7 +8,7 @@ Fetching daily weather forecasts for London, Leeds and Bristol from the Open-Met
 - Calculates average maximum temperature (°C) and total rainfall (mm)
 
 ## Run it
-Install `requests`, then run `fetch_weather.ipynb`.
+Install `requests`, then run `Fetch_Weather.ipynb`.
 
 ##Next
 Load all cities into a database and add data quality checks.
